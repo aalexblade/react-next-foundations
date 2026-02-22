@@ -1,4 +1,4 @@
-import LikeButton from "./like-button";
+import ReactionButton from "./reaction-button";
 
 function Header({ title }) {
   return <h1>{title ? title : "Default title"}</h1>;
@@ -15,7 +15,10 @@ export default function HomePage() {
           <li key={name}>{name}</li>
         ))}
       </ul>
-      <LikeButton />
+     <div className="action">
+      <ReactionButton type="like" />
+      <ReactionButton type="dislike"/>
+     </div>
     </div>
   );
 }
